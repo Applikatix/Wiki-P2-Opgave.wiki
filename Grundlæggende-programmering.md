@@ -1,4 +1,4 @@
-Lorem ipsum dolor sit amet.
+I grundlæggende programmering lærte vi de basale principer i programmering med C#...
 # Målpinde
 1. Eleven kan anvende et programmeringssprog til at udarbejde mindre konsol programmer, herunder fejlfinde og teste dem (overordnet mål som punkt 1-12 dækker).
 2. Eleven kan vælge en hensigtsmæssig datatype til en opgave.
@@ -13,3 +13,7 @@ Lorem ipsum dolor sit amet.
 11. Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.
 12. Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
 
+# Overblik
+...
+# Eksempler & Opgaver
+...
