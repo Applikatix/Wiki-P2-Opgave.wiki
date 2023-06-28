@@ -14,6 +14,18 @@ I grundlæggende programmering lærte vi de basale principer i programmering med
 12. Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
 
 # Overblik
-...
+```cs
+using System;
+namespace ConsoleApp {
+    class Program {
+        static void Main(string[] args) {
+            Console.WriteLine("Hello world!);
+        }
+    }
+}
+```
+```cs
+   public static void MyMethod(int number, string text) { }
+```
 # Eksempler & Opgaver
 ...
