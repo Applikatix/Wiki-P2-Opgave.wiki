@@ -25,10 +25,11 @@ namespace ConsoleApp {
 }
 ```
 ```cs
-
-//    modifiers    return type    navn            parameters         body
-//  -------------     ----      --------  -------------------------  ---
-    public static     void      MyMethod  (int number, string text)  { }
+// [access modifier] [[static]] [return type] [Name]   ([parameters..])          { [body] }
+   public            static     void          MyMethod (int number, string text) {
+       // kode
+       // ...
+   }
 ```
 # Eksempler & Opgaver
 ...
