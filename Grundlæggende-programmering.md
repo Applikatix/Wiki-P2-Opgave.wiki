@@ -25,11 +25,17 @@ namespace ConsoleApp {
 }
 ```
 ```cs
-// [access modifier] [[static]] [return type] [Name]   ([parameters..])          { [body] }
-   public            static     void          MyMethod (int number, string text) {
-       // kode
-       // ...
-   }
+// Metoder
+// [access modifier] [[static]] [return type] [Name] ([parameters..]) { [body] }
+
+public void AddTwoToField() {
+    _field += 2;
+}
+
+public static int AddNumbers(int x, int y) {
+    int result = x + y;
+    return result;
+}
 ```
 # Eksempler & Opgaver
 ...
