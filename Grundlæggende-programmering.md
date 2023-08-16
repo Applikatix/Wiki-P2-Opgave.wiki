@@ -24,6 +24,33 @@ namespace ConsoleApp {
     }
 }
 ```
+
+## Typer
+```cs
+using System;
+
+// Organisering af typer med namespace
+// namespace [Name] { [Types]... }
+namespace TestClassLibrary {
+
+    // Class (Reference type)
+    // [access modifier] [[static]] class [Name] { [members]... }
+    public static class ClassName { }
+
+    // Struct (Value type)
+    // [access modifier] struct [Name] { [members]... }
+    internal struct StructName { }
+
+    // Enum (Value type)
+    // [access modifier] enum [Name] { [Values,]... }
+    internal enum EnumName {
+        First,
+        Second,
+        Third,
+    }
+}
+```
+## Medlemmer
 ```cs
 // Metoder
 // [access modifier] [[static]] [return type] [Name] ([parameters..]) { [body] }
@@ -37,5 +64,3 @@ public static int AddNumbers(int x, int y) {
     return result;
 }
 ```
-# Eksempler & Opgaver
-...
