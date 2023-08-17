@@ -31,7 +31,7 @@ namespace ConsoleApp {
 ```
 namespace [Name] { [Types]... }
 ```
-Text...
+Et namespace er en måde at organisere typer på. I et namespace kan man have forskellige typer (Klasser, Strukture, osv.) og andre namespaces. Hved at bruger ```using [Namespace];``` kan du bruge alle offentlige typer i det namespace. F.eks. hvis du vil bruge ```List<T>``` skal du i toppen af dit program skrive ```using System.Collections.Generic;``` fordi ```List<T>``` typen ligger i namespacet ```Generic``` som ligger i ```Collections``` som ligger i ```System```.
 ```cs
 using System;
 
@@ -52,7 +52,11 @@ namespace Namespace {
 ```
 
 ### Access modifier
-Tekst...
+Alle typer og type medlemmer har en bestemt synlighed/access level der styre hvor de kan blive kaldet fra. En type/medlem kan være:
+* private: Kan kun bruges i den samme klasse/struktur de er defineret.
+* public: Kan bruges hvor som helst i projektet og andre projekter der referere til det.
+* protected: Kan kun bruges i den samme klasse de er defineret eller klasser der arver fra den.
+* internal: Kan kun bruges i det samme projekt de er defineret (Helt teknisk kan de kun bruges i den samme "Assembly", dvs. _.exe_ eller _.dll_ fil).
 
 ### Class
 ```
