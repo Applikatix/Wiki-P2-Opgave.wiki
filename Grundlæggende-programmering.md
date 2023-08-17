@@ -25,9 +25,9 @@ namespace ConsoleApp {
 }
 ```
 
-## Typer
+# Typer
 
-### Namespace
+## Namespace
 ```
 namespace [Name] { [Types]... }
 ```
@@ -53,16 +53,16 @@ namespace Namespace {
 
 ### Access modifier
 Alle typer og type medlemmer har en bestemt synlighed/access level der styre hvor de kan blive kaldet fra. En type/medlem kan være:
-* private: Kan kun bruges i den samme klasse/struktur de er defineret.
-* public: Kan bruges hvor som helst i projektet og andre projekter der referere til det.
-* protected: Kan kun bruges i den samme klasse de er defineret eller klasser der arver fra den.
-* internal: Kan kun bruges i det samme projekt de er defineret (Helt teknisk kan de kun bruges i den samme "Assembly", dvs. _.exe_ eller _.dll_ fil).
+* __private:__ Kan kun bruges i den samme klasse/struktur de er defineret.
+* __public:__ Kan bruges hvor som helst i projektet og andre projekter der referere til det.
+* __protected:__ Kan kun bruges i den samme klasse de er defineret eller klasser der arver fra den.
+* __internal:__ Kan kun bruges i det samme projekt de er defineret (Helt teknisk kan de kun bruges i den samme "Assembly", dvs. _.exe_ eller _.dll_ fil).
 
-### Class
+## Class
 ```
 [access modifier] [[static]] class [Name] { [members]... }
 ```
-Text...
+Tekst...
 ```cs
 class Class {
     private int field;
@@ -78,9 +78,9 @@ class Class {
 }
 ```
 
-## Medlemmer
+# Medlemmer
 
-### Field
+## Field
 ```
 [access modifier] [[static]] [[readonly]] [type] [_name] [[= value]];
 ```
@@ -94,7 +94,7 @@ Tekst...
     private readonly bool readonly_field;
 ```
 
-### Property
+## Property
 ```
 [access modifier] [type] [Name] {
     get { [return value] }
@@ -124,7 +124,7 @@ Tekst...
     public int Value3 { get; } // Man kan undvære endten 'get' eller 'set' (autoimplimenterede properties skal have 'get')
 ```
 
-### Method
+## Method
 ```
 [access modifier] [[static]] [return type] [Name] ([parameters,]...) { [body] }
 ```
@@ -141,7 +141,7 @@ Tekst...
     }
 ```
 
-### Constructor
+## Constructor
 ```
 [access modifier] [Class name] ([parameters,]...) { [body] }
 ```
