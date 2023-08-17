@@ -89,7 +89,12 @@ Tekst...
     }
 
     // Forkorted måde at skrive property på hvis der ikke er kode at afvikle
-    public int PropertyAlt { get; set; }
+    public int AutoProperty { get; set; }
+
+    // Flere muligheder
+    public int Value1 { get; private set; } // Endten 'get' eller 'set' kan have en anden access modifier
+    public int Value2 { get; init; } // Med 'init' kan værdien kun sættes i en 'object initializor' eller konstruktør
+    public int Value3 { get; } // Man kan undvære endten 'get' eller 'set' (autoimplimenterede properties skal have 'get')
 ```
 
 ### Method
