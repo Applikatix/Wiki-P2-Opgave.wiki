@@ -50,17 +50,73 @@ namespace TestClassLibrary {
     }
 }
 ```
+
 ## Medlemmer
+
+### Field
+```
+[access modifier] [[static]] [[readonly]] [type] [_name] [[= value]];
+```
+Tekst...
+
 ```cs
-// Metoder
-// [access modifier] [[static]] [return type] [Name] ([parameters..]) { [body] }
+    private int field;
 
-public void AddTwoToField() {
-    _field += 2;
-}
+    private static string static_field = "text";
 
-public static int AddNumbers(int x, int y) {
-    int result = x + y;
-    return result;
+    private readonly bool readonly_field;
+```
+
+### Property
+```
+[access modifier] [type] [Name] {
+    get { [return value] }
+    set { [set value] }
 }
+```
+Tekst...
+
+```cs
+    public int Property {
+        get {
+            // kode...
+            return field;
+        }
+        set {
+            // kode...
+            field = value;
+        }
+    }
+
+    // Forkorted måde at skrive property på hvis der ikke er kode at afvikle
+    public int PropertyAlt { get; set; }
+```
+
+### Method
+```
+[access modifier] [[static]] [return type] [Name] ([parameters,]...) { [body] }
+```
+Tekst...
+
+```cs
+    public void Method() {
+        field++;
+    }
+
+    public static string StaticMethod(string str) {
+        static_field += str;
+        return static_field;
+    }
+```
+
+### Constructor
+```
+[access modifier] [Class name] ([parameters,]...) { [body] }
+```
+Tekst...
+
+```cs
+    public Class(int num) {
+        Property = num;
+    }
 ```
