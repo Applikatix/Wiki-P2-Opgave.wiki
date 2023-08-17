@@ -26,28 +26,51 @@ namespace ConsoleApp {
 ```
 
 ## Typer
+
+### Namespace
+```
+namespace [Name] { [Types]... }
+```
+Text...
 ```cs
 using System;
 
-// Organisering af typer med namespace
-// namespace [Name] { [Types]... }
-namespace TestClassLibrary {
+namespace Namespace {
+    public class Class { }
 
-    // Class (Reference type)
-    // [access modifier] [[static]] class [Name] { [members]... }
-    public static class ClassName { }
+    public struct Struct { }
 
-    // Struct (Value type)
-    // [access modifier] struct [Name] { [members]... }
-    internal struct StructName { }
+    public enum Enum { }
 
-    // Enum (Value type)
-    // [access modifier] enum [Name] { [Values,]... }
-    internal enum EnumName {
-        First,
-        Second,
-        Third,
+    public record Record(int A, string B, bool C);
+
+    namespace SubNamespace {
+        // Flere typer
+        // ...
     }
+}
+```
+
+### Access modifier
+Tekst...
+
+### Class
+```
+[access modifier] [[static]] class [Name] { [members]... }
+```
+Text...
+```cs
+class Class {
+    private int field;
+
+    public int Property {
+        get { /*return*/ }
+        set { /*assign*/ }
+    }
+
+    public Class(int n) { }
+
+    public void Method(int n) { }
 }
 ```
 
