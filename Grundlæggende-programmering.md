@@ -169,19 +169,3 @@ Tekst...
 obj.Method();
 Class.StaticMethod("tekst");
 ```
-
-## Constructor
-```
-[access modifier] [Class name] ([parameters,]...) { [body] }
-```
-
-En konstruktør bruges når man laver en ny instans af en klasse med 'new'.
-
-```cs
-    public Class(int num) {
-        Property = num;
-    }
-```
-```cs
-Class obj = new Class(5);
-```
