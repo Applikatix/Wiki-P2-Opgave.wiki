@@ -106,7 +106,7 @@ En konstruktør bruges når man laver en ny instans af en klasse med 'new'.
 
 ```cs
     public Class(int num) {
-        Property = num;
+        field = num;
     }
 ```
 ```cs
