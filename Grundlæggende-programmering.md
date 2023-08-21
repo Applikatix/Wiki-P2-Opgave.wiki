@@ -87,7 +87,7 @@ class Class {
 [access modifier] [[static]] [[readonly]] [type] [_name] [[= value]];
 ```
 
-Et feldt er en variabel der indeholder noget data. Som udgangspunkt skal feldter være private og må kun kunne tilgåes udefra med en egenskab/property.
+Et feldt er en variabel der indeholder noget data. Som udgangspunkt skal feldter være private og må kun kunne tilgåes udefra med en egenskab.
 
 ```cs
     private int field;
@@ -97,7 +97,7 @@ Et feldt er en variabel der indeholder noget data. Som udgangspunkt skal feldter
     private readonly bool readonly_field;
 ```
 
-## Constructor
+## Constructor/Konstruktør
 ```
 [access modifier] [Class name] ([parameters,]...) { [body] }
 ```
