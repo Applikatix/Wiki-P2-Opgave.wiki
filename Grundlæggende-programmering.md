@@ -82,6 +82,21 @@ class Class {
 
 # Members/Medlemmer
 
+## Field/feldt
+```
+[access modifier] [[static]] [[readonly]] [type] [_name] [[= value]];
+```
+
+Et feldt er en variabel der indeholder noget data. Som udgangspunkt skal feldter være private og må kun kunne tilgåes udefra med en egenskab/property.
+
+```cs
+    private int field;
+
+    private static string static_field = "text";
+
+    private readonly bool readonly_field;
+```
+
 ## Constructor
 ```
 [access modifier] [Class name] ([parameters,]...) { [body] }
@@ -96,21 +111,6 @@ En konstruktør bruges når man laver en ny instans af en klasse med 'new'.
 ```
 ```cs
 Class obj = new Class(5);
-```
-
-## Field/feldt
-```
-[access modifier] [[static]] [[readonly]] [type] [_name] [[= value]];
-```
-
-Et feldt er en variabel der indeholder noget data. Som udgangspunkt skal feldter være private og må kun kunne tilgåes udefra med en egenskab/property.
-
-```cs
-    private int field;
-
-    private static string static_field = "text";
-
-    private readonly bool readonly_field;
 ```
 
 ## Property/Egenskab
