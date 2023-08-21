@@ -58,11 +58,13 @@ Alle typer og type medlemmer har en bestemt synlighed/access level der styre hvo
 * __protected:__ Kan kun bruges i den samme klasse de er defineret eller klasser der arver fra den.
 * __internal:__ Kan kun bruges i det samme projekt de er defineret (Helt teknisk kan de kun bruges i den samme "Assembly", dvs. _.exe_ eller _.dll_ fil).
 
-## Class
+## Class/Klasse
 ```
 [access modifier] [[static]] class [Name] { [members]... }
 ```
+
 Tekst...
+
 ```cs
 class Class {
     private int field;
@@ -78,13 +80,30 @@ class Class {
 }
 ```
 
-# Medlemmer
+# Members/Medlemmer
 
-## Field
+## Constructor
+```
+[access modifier] [Class name] ([parameters,]...) { [body] }
+```
+
+En konstruktør bruges når man laver en ny instans af en klasse med 'new'.
+
+```cs
+    public Class(int num) {
+        Property = num;
+    }
+```
+```cs
+Class obj = new Class(5);
+```
+
+## Field/feldt
 ```
 [access modifier] [[static]] [[readonly]] [type] [_name] [[= value]];
 ```
-Tekst...
+
+Et feldt er en variabel der indeholder noget data. Som udgangspunkt skal feldter være private og må kun kunne tilgåes udefra med en egenskab/property.
 
 ```cs
     private int field;
@@ -94,14 +113,15 @@ Tekst...
     private readonly bool readonly_field;
 ```
 
-## Property
+## Property/Egenskab
 ```
 [access modifier] [type] [Name] {
     get { [return value] }
     set { [set value] }
 }
 ```
-Tekst...
+
+En egenskab er en slags 'brugerinterfase' for et feldt så man kan styre hvordan en bruger af objektet kan bruge den indkapslede data. Den har en 'Get' metode, der bruges til at hente en værdi fra et objekt, og en 'Set' metode, der bruges til at tildele en værdi.
 
 ```cs
     public int Property {
@@ -123,11 +143,16 @@ Tekst...
     public int Value2 { get; init; } // Med 'init' kan værdien kun sættes i en 'object initializor' eller konstruktør
     public int Value3 { get; } // Man kan undvære endten 'get' eller 'set' (autoimplimenterede properties skal have 'get')
 ```
+```cs
+obj.Property = 5; //set
+int x = obj.Property; //get
+```
 
-## Method
+## Method/Metode
 ```
 [access modifier] [[static]] [return type] [Name] ([parameters,]...) { [body] }
 ```
+
 Tekst...
 
 ```cs
@@ -140,15 +165,23 @@ Tekst...
         return static_field;
     }
 ```
+```cs
+obj.Method();
+Class.StaticMethod("tekst");
+```
 
 ## Constructor
 ```
 [access modifier] [Class name] ([parameters,]...) { [body] }
 ```
-Tekst...
+
+En konstruktør bruges når man laver en ny instans af en klasse med 'new'.
 
 ```cs
     public Class(int num) {
         Property = num;
     }
+```
+```cs
+Class obj = new Class(5);
 ```
