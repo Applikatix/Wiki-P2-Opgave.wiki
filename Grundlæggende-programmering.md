@@ -63,7 +63,7 @@ Alle typer og type medlemmer har en bestemt synlighed/access level der styre hvo
 [access modifier] [[static]] class [Name] { [members]... }
 ```
 
-Tekst...
+En klasse er en reference type. Når man laver en instans af en klasse med ```new``` operatoren og gemmer den i en variabel, gemmer man en reference til objektet. 
 
 ```cs
 class Class {
@@ -78,6 +78,21 @@ class Class {
 
     public void Method(int n) { }
 }
+```
+```cs
+int x = 5;
+int y = x;
+x = 10;
+
+Console.WriteLine(x); // 10
+Console.WriteLine(y); // 5
+
+var a = new Class(5);
+var b = a;
+a.Property = 10;
+
+Console.WriteLine(a.Property); // 10
+Console.WriteLine(b.Property); // 10
 ```
 
 # Members/Medlemmer
@@ -110,7 +125,7 @@ En konstruktør bruges når man laver en ny instans af en klasse med 'new'.
     }
 ```
 ```cs
-Class obj = new Class(5);
+Class x = new Class(5);
 ```
 
 ## Property/Egenskab
@@ -153,7 +168,7 @@ int x = obj.Property; //get
 [access modifier] [[static]] [return type] [Name] ([parameters,]...) { [body] }
 ```
 
-Tekst...
+En metode er en funktion der er associeret med en bestemt klasse.
 
 ```cs
     public void Method() {
